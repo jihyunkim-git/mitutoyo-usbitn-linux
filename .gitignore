@@ -1,0 +1,4 @@
+# recorded measurements stay on this PC
+data/
+__pycache__/
+*.csv
